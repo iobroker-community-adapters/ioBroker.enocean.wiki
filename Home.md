@@ -8,6 +8,7 @@ The current implementation is based on the Node-Enocean implementation and needs
 
 
 ### Devices configuration 
-The devices are configured automatically or manually. Unfortunately is automatic detection doesn't work as expected and is not recommanded.
+The devices are configured automatically or manually. Unfortunately the automatic detection doesn't work as expected and is not recommanded.
+
 [Click here for an overview](https://github.com/Jey-Cee/ioBroker.enocean/wiki/Device-Configuration---EEP-and-Description)
 
