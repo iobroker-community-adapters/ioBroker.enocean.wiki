@@ -1,4 +1,4 @@
-# ioBroker EnoCean
+# ioBroker EnOcean
 ## These pages describe the current state of the EnOcean implementation for ioBroker.
 
 ### Prerequisites
