@@ -11,7 +11,7 @@ The serial port and timeout is configured in the admin view using the following 
 The "Devices" tab contains an over about the devices and devices can be added and deleted.
 <img src="https://github.com/Jey-Cee/ioBroker.enocean/wiki/images/enocean_devices.png" width="500">
 
-The "Add Device Dialog" is used to add device manually. The entries for EEP and "Description" are shown [here](https://github.com/Jey-Cee/ioBroker.enocean/wiki/Device-Configuration---EEP-and-Description)
+The "Add Device Dialog" is used to add device manually. The entries for EEP and "Description" are shown [here](https://github.com/Jey-Cee/ioBroker.enocean/wiki/Device-Configuration---EEP-and-Description) and have to be added as they are shown in the table.
 
 <img src="https://github.com/Jey-Cee/ioBroker.enocean/wiki/images/enocean_devices_add.png" width="300">
 
