@@ -2,11 +2,12 @@
 ## These pages describe the current state of the EnOcean implementation for ioBroker.
 
 ### Prerequisites
-The current implementation is based on the Node-Enocean implementation and needes therefore Nodejs version 7 or higher.
+The current implementation is based on the Node-Enocean implementation and needs therefore Nodejs version 7 or higher.
 
 ### User interface
 
 
 ### Devices configuration 
+The devices are configured automatically or manually. Unfortunately is automatic detection doesn't work as expected and is not recommanded.
 
 
