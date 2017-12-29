@@ -2,7 +2,7 @@
 ## These pages describe the current state of the EnOcean implementation for ioBroker.
 
 ### Prerequisites
-The current implementation is based on the Node-Enocean implementation and needs therefore Nodejs version 7 or higher.
+The current implementation is based on the Node-Enocean implementation and needs therefore Nodejs version 8 or higher.
 
 ### User interface
 The serial port and timeout is configured in the admin view using the following mask:
