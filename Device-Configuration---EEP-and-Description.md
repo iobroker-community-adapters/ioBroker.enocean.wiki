@@ -1,5 +1,5 @@
 ## Device Configuration - EEP and Description
-### Supported EEPs (based on EEP spcificeation 2.6.3):
+### Supported EEPs (based on EEP specification 2.6.3):
 | EEP | Description | "DESC" field | Devices |
 | ------------- | ------------- | ------------- | -------------
 | D5-00-01 | Single Input Contact | **native** | 
