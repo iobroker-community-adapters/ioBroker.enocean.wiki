@@ -1,0 +1,1 @@
+# Admin adapter V3 settings
